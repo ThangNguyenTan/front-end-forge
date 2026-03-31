@@ -2,7 +2,7 @@
 
 import { motion, AnimatePresence } from "framer-motion";
 import Link from 'next/link'
-import { BookOpen, LucideSearch, LucideChevronRight, LucideFilter, LucideStar, LucideZap, LucideBookCheck } from 'lucide-react'
+import { BookOpen, LucideSearch, LucideChevronRight, LucideFilter, LucideZap, LucideBookCheck } from 'lucide-react'
 import { CONTENT_THEORY } from '@/lib/theory-data';
 import { cn, calculateReadingTime } from "@/lib/utils";
 import { useState, useMemo } from "react";

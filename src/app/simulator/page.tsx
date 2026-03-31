@@ -1,7 +1,7 @@
 "use client";
 
-import { motion, AnimatePresence } from "framer-motion";
-import { LucideZap, LucideSparkles, LucideClock, LucidePlay, LucideTrophy, LucideBookOpen, LucideCode2, LucideTarget, LucideShieldCheck, LucideChevronRight } from "lucide-react";
+import { motion } from "framer-motion";
+import { LucideZap, LucideSparkles, LucideClock, LucidePlay, LucideCode2, LucideTarget, LucideShieldCheck, LucideChevronRight } from "lucide-react";
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 import Link from "next/link";
@@ -68,7 +68,7 @@ export default function SimulatorSetup() {
              Pick your <br/><span className="premium-gradient-text italic">Interview Track</span>
            </h1>
            <p className="text-muted-foreground text-xl max-w-2xl leading-relaxed font-medium">
-             Tailor the "Forge Engine" to your career goals. High-fidelity questions curated for specific job roles.
+             Tailor the &ldquo;Forge Engine&rdquo; to your career goals. High-fidelity questions curated for specific job roles.
            </p>
         </section>
 

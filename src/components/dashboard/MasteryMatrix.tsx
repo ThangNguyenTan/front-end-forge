@@ -90,7 +90,7 @@ export function MasteryMatrix() {
              </div>
              <div>
                 <p className="text-sm font-bold text-white uppercase tracking-widest">Growth Recommendation</p>
-                <p className="text-xs text-muted-foreground mt-1 max-w-sm">Focus on <b>Advanced Performance Patterns</b>. You've completed 80% of JS but only 60% of Performance tracks.</p>
+                <p className="text-xs text-muted-foreground mt-1 max-w-sm">Focus on <b>Advanced Performance Patterns</b>. You&apos;ve completed 80% of JS but only 60% of Performance tracks.</p>
              </div>
           </div>
           <div className="px-6 py-2 rounded-full bg-white/5 border border-white/5 text-[10px] font-bold uppercase tracking-widest hover:text-white transition-colors">

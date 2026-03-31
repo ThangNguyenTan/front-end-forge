@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { LucideTarget, LucideZap, LucideActivity, LucideTrophy } from "lucide-react";
+import { LucideTarget, LucideActivity, LucideTrophy } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const TRENDS = [

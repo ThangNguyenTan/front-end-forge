@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { LucideLineChart, LucideZap, LucideTrophy, LucideFlame, LucideArrowUpRight, LucideCheckCircle2, LucidePlay, LucideSparkles, LucideBookOpen, LucideChevronRight } from "lucide-react";
+import { LucideLineChart, LucideZap, LucideTrophy, LucideFlame, LucideArrowUpRight, LucideCheckCircle2, LucidePlay, LucideSparkles, LucideBookOpen } from "lucide-react";
 import { MasteryMatrix } from "@/components/dashboard/MasteryMatrix";
 import { PerformanceAnalytics } from "@/components/dashboard/PerformanceAnalytics";
 import { useState } from "react";
@@ -223,7 +223,7 @@ export default function Dashboard() {
                         <h4 className="text-xs font-bold uppercase tracking-widest text-amber-500">Milestone reached</h4>
                      </div>
                      <p className="font-bold text-xl leading-snug">Elite Problem Solver</p>
-                     <p className="text-xs text-muted-foreground mt-2 leading-relaxed">You've solved more than 100 Javascript challenges this month.</p>
+                     <p className="text-xs text-muted-foreground mt-2 leading-relaxed">You&apos;ve solved more than 100 Javascript challenges this month.</p>
                   </div>
                 </motion.div>
               </section>

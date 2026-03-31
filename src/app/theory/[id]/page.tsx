@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useScroll, useSpring, AnimatePresence } from "framer-motion";
+import { motion, useScroll, useSpring } from "framer-motion";
 import { getTheoryById, CONTENT_THEORY } from "@/lib/theory-data";
 import ReactMarkdown from 'react-markdown';
 import remarkGfm from 'remark-gfm';
@@ -9,7 +9,7 @@ import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import { cn, calculateReadingTime } from "@/lib/utils";
 import { ForgeMentor } from "@/components/mentor/ForgeMentor";
-import { useState, useMemo, useEffect } from "react";
+import { useState, useMemo } from "react";
 
 export default function TheoryDetailPage() {
   const params = useParams();
@@ -147,8 +147,7 @@ export default function TheoryDetailPage() {
                <ReactMarkdown 
                  remarkPlugins={[remarkGfm]}
                  components={{
-                   code({node, inline, className, children, ...props}: any) {
-                     const match = /language-(\w+)/.exec(className || '')
+                   code({ inline, className, children, ...props }: Record<string, unknown>) {
                      return !inline ? (
                        <div className="relative group my-8">
                          <div className="absolute top-0 right-0 p-3 flex gap-2">
@@ -168,9 +167,10 @@ export default function TheoryDetailPage() {
                        </code>
                      )
                    },
-                   img({src, alt}: any) {
+                   img({ src, alt }: { src?: string; alt?: string }) {
                      return (
                         <div className="my-12 relative group rounded-2xl overflow-hidden border border-white/10 shadow-2xl">
+                           {/* eslint-disable-next-line @next/next/no-img-element */}
                            <img src={src} alt={alt} className="w-full h-auto transform transition-transform group-hover:scale-[1.02] duration-700" />
                            <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-bottom p-6 opacity-0 group-hover:opacity-100 transition-opacity">
                               <span className="text-xs text-white/60 mt-auto flex items-center gap-2">
@@ -202,7 +202,7 @@ export default function TheoryDetailPage() {
                 {['low', 'medium', 'high'].map((level) => (
                    <button 
                       key={level}
-                      onClick={() => setConfidence(level as any)}
+                      onClick={() => setConfidence(level as 'low' | 'medium' | 'high')}
                       className={cn(
                         "w-32 py-4 rounded-2xl text-[10px] font-bold uppercase tracking-[0.2em] transition-all border",
                         confidence === level 

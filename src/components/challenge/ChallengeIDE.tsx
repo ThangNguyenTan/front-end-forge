@@ -6,7 +6,7 @@ import { SandpackProvider, SandpackLayout, SandpackPreview } from '@codesandbox/
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import { Challenge } from '@/types'
-import { ChevronLeft, Send, Lightbulb, Play, LucideCode2, LucideSparkles, LucideCheckCircle2, LucideRotateCw } from 'lucide-react'
+import { ChevronLeft, Send, LucideCode2, LucideSparkles, LucideCheckCircle2, LucideRotateCw } from 'lucide-react'
 import Link from 'next/link'
 import { cn } from '@/lib/utils'
 import { ForgeMentor } from '@/components/mentor/ForgeMentor'

@@ -1,8 +1,8 @@
 "use client";
 
 import { motion, AnimatePresence } from "framer-motion";
-import { useState, useEffect, useCallback, useMemo } from "react";
-import { LucideChevronRight, LucideChevronLeft, LucideClock, LucideCheckCircle2, LucideCode2, LucideSparkles, LucideX } from "lucide-react";
+import { useState, useEffect, useMemo } from "react";
+import { LucideChevronRight, LucideChevronLeft, LucideClock, LucideCheckCircle2, LucideSparkles, LucideX } from "lucide-react";
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { CONTENT_THEORY } from '@/lib/theory-data';
