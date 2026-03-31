@@ -147,7 +147,8 @@ export default function TheoryDetailPage() {
                <ReactMarkdown 
                  remarkPlugins={[remarkGfm]}
                  components={{
-                   code({ inline, className, children, ...props }: Record<string, unknown>) {
+                   // eslint-disable-next-line @typescript-eslint/no-explicit-any
+                   code({ inline, className, children, ...props }: any) {
                      return !inline ? (
                        <div className="relative group my-8">
                          <div className="absolute top-0 right-0 p-3 flex gap-2">
